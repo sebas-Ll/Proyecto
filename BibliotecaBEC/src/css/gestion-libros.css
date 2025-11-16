@@ -1,0 +1,176 @@
+/*-------------contenedor------------*/
+.contenedor {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    min-width: 600px;
+    margin: 0 auto;
+    overflow-y: auto;
+    height: 80vh;
+}
+
+.tabs {
+    display: flex;
+    background-color: white;
+}
+
+.tab-boton {
+    padding: 15px;
+    flex: 1;
+    text-align: center;
+    background-color: #e0e0e0;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    border-radius: 10px 0 0 0;
+}
+
+.tab-boton:hover {
+    background-color: #d0d0d0;
+}
+
+.tab-boton.activo {
+    background-color: white;
+    color: #802016;
+    border-bottom: 3px solid #802016;
+}
+
+.form-container {
+    padding: 20px;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+
+
+
+/*--------------contenedor buscar----------*/
+.form-seccion {
+    display: none;
+}
+
+.form-seccion.activo {
+    display: block;
+    animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+    from {
+    opacity: 0;
+    }
+    to {
+    opacity: 1;
+    }
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+}
+
+.form-grupo {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #555;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+button {
+    background-color: #802016;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #993027;
+}
+
+.book-info {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    border-left: 4px solid #4caf50;
+
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%; 
+
+
+}
+
+.book-info h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.book-info p {
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.oculto {
+    display: none;
+}
+
+/* ---------Estilo general del formato-------------*/
+select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: #fff;
+    color: #333;
+    cursor: pointer;
+    appearance: none;
+    transition: all 0.3s ease;
+    background-image: linear-gradient(to bottom, #ffffff, #f9f9f9);
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 16px;
+}
+
+select option {
+    background-color: #fff;
+    color: #333;
+    font-size: 15px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+select option[value=""] {
+    color: #888;
+    font-style: italic;
+}

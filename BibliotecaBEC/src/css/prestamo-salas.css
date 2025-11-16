@@ -1,0 +1,95 @@
+/* ----------------contenedor------------------*/
+.solicitud-sala {
+    background-color: white;
+    min-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 8px;
+    overflow-y: auto;
+    position: relative;
+    height: 80vh;
+}
+
+.solicitud-sala h2 {
+    background-color: #802016;
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.formulario-solicitud {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.grupo-formulario {
+    margin-bottom: 15px;
+}
+
+.grupo-formulario label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.grupo-formulario input,
+.grupo-formulario select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.boton-enviar {
+    background-color: #802016;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+}
+
+.boton-enviar:hover {
+    background-color: #993027;
+}
+
+.lista-solicitudes {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    color: #333;
+}
+
+.item-solicitud {
+    background: whitesmoke;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    border-left: 4px solid #802016;
+}
+
+.info-solicitud {
+    line-height: 1.6;
+}
+
+.estado {
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+.estado.pendiente {
+    background-color: #fff3cd;
+    color: #856404;
+}
